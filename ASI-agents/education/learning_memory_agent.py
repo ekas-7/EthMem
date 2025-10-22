@@ -100,7 +100,7 @@ memory_storage = MemoryStorageInterface()
 
 learning_memory_agent = Agent(
     name="learning_memory_agent",
-    seed="learning_memory_agent_seed_zkMem_2024",
+    seed="learning_memory_agent_seed_ETHMem_2024",
     mailbox="REMOVED"
 )
 

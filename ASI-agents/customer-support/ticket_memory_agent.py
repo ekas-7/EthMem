@@ -92,7 +92,7 @@ memory_storage = MemoryStorageInterface()
 
 ticket_memory_agent = Agent(
     name="ticket_memory_agent",
-    seed="ticket_memory_agent_seed_zkMem_2024",
+    seed="ticket_memory_agent_seed_ETHMem_2024",
     mailbox="REMOVED"
 )
 

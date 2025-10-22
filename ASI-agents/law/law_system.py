@@ -56,14 +56,14 @@ class MemoryResponse(Model):
 # Initialize Lawyer Agent
 lawyer_agent = Agent(
     name="lawyer_agent",
-    seed="lawyer_agent_seed_phrase_zkMem_2024",
+    seed="lawyer_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 
 # Initialize Client Agent
 client_agent = Agent(
     name="client_agent",
-    seed="client_agent_seed_phrase_zkMem_2024",
+    seed="client_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 
@@ -73,7 +73,7 @@ memory_storage = MemoryStorageInterface()
 
 memory_agent = Agent(
     name="case_memory_agent",
-    seed="case_memory_agent_seed_zkMem_2024",
+    seed="case_memory_agent_seed_ETHMem_2024",
     mailbox="REMOVED"
 )
 

@@ -7,7 +7,7 @@ from support_agent import SupportTicket, SupportResponse
 
 customer_agent = Agent(
     name="customer_agent",
-    seed="customer_agent_seed_phrase_zkMem_2024",
+    seed="customer_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

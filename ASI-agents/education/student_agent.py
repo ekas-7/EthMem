@@ -7,7 +7,7 @@ from tutor_agent import LearningQuery, TutoringResponse
 
 student_agent = Agent(
     name="student_agent",
-    seed="student_agent_seed_phrase_zkMem_2024",
+    seed="student_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

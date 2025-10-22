@@ -56,7 +56,7 @@ class MemoryResponse(Model):
 
 advisor_agent = Agent(
     name="advisor_agent",
-    seed="advisor_agent_seed_phrase_zkMem_2024",
+    seed="advisor_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

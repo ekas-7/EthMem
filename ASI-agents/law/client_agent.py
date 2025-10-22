@@ -13,7 +13,7 @@ from lawyer_agent import LegalQuery, LegalAdvice, ConsultationRequest, Consultat
 # Initialize Client Agent
 client_agent = Agent(
     name="client_agent",
-    seed="client_agent_seed_phrase_zkMem_2024",
+    seed="client_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

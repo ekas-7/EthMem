@@ -106,7 +106,7 @@ class MemoryStorageInterface:
 # Initialize Case Memory Agent
 memory_agent = Agent(
     name="case_memory_agent",
-    seed="case_memory_agent_seed_zkMem_2024",
+    seed="case_memory_agent_seed_ETHMem_2024",
     mailbox="REMOVED"
 )
 

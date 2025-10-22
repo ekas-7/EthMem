@@ -96,7 +96,7 @@ memory_storage = MemoryStorageInterface()
 
 portfolio_memory_agent = Agent(
     name="portfolio_memory_agent",
-    seed="portfolio_memory_agent_seed_zkMem_2024",
+    seed="portfolio_memory_agent_seed_ETHMem_2024",
     mailbox="REMOVED"
 )
 

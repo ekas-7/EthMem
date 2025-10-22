@@ -7,7 +7,7 @@ from advisor_agent import FinancialQuery, FinancialAdvice
 
 investor_agent = Agent(
     name="investor_agent",
-    seed="investor_agent_seed_phrase_zkMem_2024",
+    seed="investor_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

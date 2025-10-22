@@ -47,7 +47,7 @@ class AppointmentConfirmation(Model):
 # Initialize Patient Agent
 patient_agent = Agent(
     name="patient_agent",
-    seed="patient_agent_seed_phrase_zkMem_2024",
+    seed="patient_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

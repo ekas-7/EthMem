@@ -76,7 +76,7 @@ class MemoryResponse(Model):
 # Initialize Tutor Agent
 tutor_agent = Agent(
     name="tutor_agent",
-    seed="tutor_agent_seed_phrase_zkMem_2024",
+    seed="tutor_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

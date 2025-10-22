@@ -73,7 +73,7 @@ class MemoryResponse(Model):
 # Initialize the Lawyer Agent with mailbox enabled
 lawyer_agent = Agent(
     name="lawyer_agent",
-    seed="lawyer_agent_seed_phrase_zkMem_2024",
+    seed="lawyer_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

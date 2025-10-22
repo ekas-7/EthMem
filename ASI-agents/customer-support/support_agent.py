@@ -73,7 +73,7 @@ class MemoryResponse(Model):
 # Initialize Support Agent with mailbox enabled
 support_agent = Agent(
     name="support_agent",
-    seed="support_agent_seed_phrase_zkMem_2024",
+    seed="support_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"
 )
 

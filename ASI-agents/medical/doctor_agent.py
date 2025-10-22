@@ -56,7 +56,7 @@ class AppointmentConfirmation(Model):
 # Using Agentverse mailbox - no local port/endpoint needed
 doctor_agent = Agent(
     name="doctor_agent",
-    seed="doctor_agent_seed_phrase_zkMem_2024",
+    seed="doctor_agent_seed_phrase_ETHMem_2024",
     mailbox="REMOVED"  # Agentverse mailbox API key
 )
 
@@ -300,10 +300,10 @@ def assess_urgency(symptoms: str, declared_urgency: str) -> str:
 def log_interaction(ctx: Context, query: MedicalQuery, advice: MedicalAdvice):
     """
     Log medical interaction for record keeping
-    In production, this would store to blockchain via zkMem smart contracts
+    In production, this would store to blockchain via ETHMem smart contracts
     """
     ctx.logger.info(f"Logging interaction for patient: {query.patient_id}")
-    # Here you would integrate with the zkMem smart contract to store
+    # Here you would integrate with the ETHMem smart contract to store
     # encrypted medical records on the blockchain
     ctx.storage.set(
         f"consultation_{query.patient_id}_{ctx.timestamp}",
