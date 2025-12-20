@@ -7,6 +7,10 @@
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-green)](https://developer.chrome.com/docs/extensions/)
 [![Hedera](https://img.shields.io/badge/Hedera-Integration-purple)](https://hedera.com/)
 
+# Demo Video 
+[![Watch the video](https://img.youtube.com/vi/dbEO7iBVujU/0.jpg)](https://youtu.be/dbEO7iBVujU)
+
+
 > **Unified LLM Memory — Your Blockchain Identity**
 > 
 > Transform your AI conversations into a portable, cryptographically-secured digital identity that you own and control.
