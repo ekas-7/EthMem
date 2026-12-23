@@ -74,7 +74,7 @@ class MemoryResponse(Model):
 lawyer_agent = Agent(
     name="lawyer_agent",
     seed="lawyer_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Define Lawyer Protocol for legal consultation

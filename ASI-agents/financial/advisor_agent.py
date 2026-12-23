@@ -57,7 +57,7 @@ class MemoryResponse(Model):
 advisor_agent = Agent(
     name="advisor_agent",
     seed="advisor_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 advisor_protocol = Protocol(name="FinancialAdvisoryProtocol", version="1.0.0")

@@ -2,13 +2,14 @@
 Student Agent - Simulates a student seeking tutoring
 """
 
+import os
 from uagents import Agent, Context, Protocol
 from tutor_agent import LearningQuery, TutoringResponse
 
 student_agent = Agent(
     name="student_agent",
     seed="student_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 student_protocol = Protocol(name="StudentLearningProtocol", version="1.0.0")

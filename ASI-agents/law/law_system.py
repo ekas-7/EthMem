@@ -57,14 +57,14 @@ class MemoryResponse(Model):
 lawyer_agent = Agent(
     name="lawyer_agent",
     seed="lawyer_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Initialize Client Agent
 client_agent = Agent(
     name="client_agent",
     seed="client_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Initialize Case Memory Agent
@@ -74,7 +74,7 @@ memory_storage = MemoryStorageInterface()
 memory_agent = Agent(
     name="case_memory_agent",
     seed="case_memory_agent_seed_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 

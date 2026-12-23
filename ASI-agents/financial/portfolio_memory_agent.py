@@ -97,7 +97,7 @@ memory_storage = MemoryStorageInterface()
 portfolio_memory_agent = Agent(
     name="portfolio_memory_agent",
     seed="portfolio_memory_agent_seed_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 memory_protocol = Protocol(name="PortfolioMemoryManagementProtocol", version="1.0.0")

@@ -77,7 +77,7 @@ class MemoryResponse(Model):
 tutor_agent = Agent(
     name="tutor_agent",
     seed="tutor_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Define Tutor Protocol

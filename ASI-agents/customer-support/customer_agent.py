@@ -2,13 +2,14 @@
 Customer Agent - Simulates a customer seeking support
 """
 
+import os
 from uagents import Agent, Context, Protocol
 from support_agent import SupportTicket, SupportResponse
 
 customer_agent = Agent(
     name="customer_agent",
     seed="customer_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 customer_protocol = Protocol(name="CustomerRequestProtocol", version="1.0.0")

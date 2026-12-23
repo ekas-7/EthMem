@@ -9,3 +9,11 @@ extension/.env
 # API Keys and secrets
 **/config.local.js
 docs/*.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key

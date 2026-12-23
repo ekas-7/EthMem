@@ -2,13 +2,14 @@
 Investor Agent - Simulates an investor seeking financial advice
 """
 
+import os
 from uagents import Agent, Context, Protocol
 from advisor_agent import FinancialQuery, FinancialAdvice
 
 investor_agent = Agent(
     name="investor_agent",
     seed="investor_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 investor_protocol = Protocol(name="InvestorQueryProtocol", version="1.0.0")

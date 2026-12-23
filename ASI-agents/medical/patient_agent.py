@@ -48,7 +48,7 @@ class AppointmentConfirmation(Model):
 patient_agent = Agent(
     name="patient_agent",
     seed="patient_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Define Patient Protocol

@@ -3,6 +3,7 @@ Client Agent - Simulates a legal client seeking consultation
 This agent demonstrates protocol-based communication with the lawyer agent.
 """
 
+import os
 from uagents import Agent, Context, Model, Protocol
 import asyncio
 
@@ -14,7 +15,7 @@ from lawyer_agent import LegalQuery, LegalAdvice, ConsultationRequest, Consultat
 client_agent = Agent(
     name="client_agent",
     seed="client_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Define Client Protocol

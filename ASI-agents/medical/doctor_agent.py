@@ -57,7 +57,7 @@ class AppointmentConfirmation(Model):
 doctor_agent = Agent(
     name="doctor_agent",
     seed="doctor_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"  # Agentverse mailbox API key
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")  # Agentverse mailbox API key
 )
 
 # Define Doctor Protocol for medical consultation

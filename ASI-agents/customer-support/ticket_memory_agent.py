@@ -93,7 +93,7 @@ memory_storage = MemoryStorageInterface()
 ticket_memory_agent = Agent(
     name="ticket_memory_agent",
     seed="ticket_memory_agent_seed_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 memory_protocol = Protocol(name="TicketMemoryManagementProtocol", version="1.0.0")

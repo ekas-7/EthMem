@@ -107,7 +107,7 @@ class MemoryStorageInterface:
 memory_agent = Agent(
     name="case_memory_agent",
     seed="case_memory_agent_seed_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Initialize storage interface

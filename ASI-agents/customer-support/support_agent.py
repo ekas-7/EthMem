@@ -74,7 +74,7 @@ class MemoryResponse(Model):
 support_agent = Agent(
     name="support_agent",
     seed="support_agent_seed_phrase_ETHMem_2024",
-    mailbox="REMOVED"
+    mailbox=os.getenv("AGENT_MAILBOX_KEY")
 )
 
 # Define Support Protocol
